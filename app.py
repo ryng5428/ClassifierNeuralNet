@@ -839,7 +839,7 @@ def main():
 
             model_drive_url = st.sidebar.text_input(
                 "Google Drive Model URL",
-                value="https://drive.google.com/file/d/1TBOIQHl63_BRIjdc56q_fNS4aqs69DSV/view?usp=sharing",
+                value="https://drive.google.com/file/d/1e7KXDCGitjQCYSabE3jAqgJeSH8vrMeP/view?usp=sharing",
                 placeholder="https://drive.google.com/file/d/YOUR_FILE_ID/view?usp=sharing",
                 help="Google Drive sharing link to the trained model (.pth file)"
             )
